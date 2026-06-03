@@ -1,0 +1,23 @@
+.link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  min-height: var(--touch-min-size);
+  padding: 4px 0;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.blue {
+  color: var(--color-primary-blue);
+}
+
+.gold {
+  color: var(--color-accent-orange);
+}
+
+.chevron {
+  width: 14px;
+  height: 14px;
+}

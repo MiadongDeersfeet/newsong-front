@@ -1,0 +1,9 @@
+.grid {
+  margin: 4px 0 8px;
+}
+
+.list {
+  display: flex;
+  justify-content: space-between;
+  gap: 4px;
+}

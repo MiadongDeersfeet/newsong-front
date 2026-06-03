@@ -1,0 +1,56 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 16px;
+  border-radius: var(--radius-lg);
+  background: var(--color-bg-card);
+  box-shadow: var(--shadow-card);
+}
+
+.cardMint {
+  background: var(--color-bg-card-mint);
+}
+
+.headerIconBlue {
+  width: 22px;
+  height: 22px;
+  color: var(--color-primary-blue);
+}
+
+.headerIconGreen {
+  width: 22px;
+  height: 22px;
+  color: var(--color-primary-green-dark);
+}
+
+.headerIconGold {
+  width: 22px;
+  height: 22px;
+  color: var(--color-accent-orange);
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.meta {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--color-text-primary);
+  line-height: 1.4;
+}
+
+.previewText {
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--color-text-secondary);
+}
+
+.footer {
+  display: flex;
+  justify-content: center;
+  padding-top: 4px;
+}

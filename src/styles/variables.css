@@ -1,0 +1,42 @@
+:root {
+  --color-primary-green: #4caf50;
+  --color-primary-green-dark: #2e7d32;
+  --color-primary-blue: #5c9ded;
+  --color-primary-blue-dark: #3d7bd4;
+  --color-accent-yellow: #f5a623;
+  --color-accent-orange: #e8a838;
+
+  --color-bg-app: #f9f9f7;
+  --color-bg-desktop: #ebe9e4;
+  --color-bg-card: #ffffff;
+  --color-bg-card-mint: #f3faf4;
+  --color-bg-card-blue: #f5f9ff;
+
+  --color-text-primary: #1f1f1f;
+  --color-text-secondary: #5c5c5c;
+  --color-text-muted: #8a8a8a;
+  --color-text-brown: #3d3229;
+
+  --color-icon-green-bg: #e8f5e9;
+  --color-icon-blue-bg: #e3f2fd;
+  --color-icon-yellow-bg: #fff8e1;
+  --color-icon-indigo-bg: #e8eaf6;
+  --color-icon-purple-bg: #f3e8ff;
+
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 20px;
+  --radius-xl: 24px;
+
+  --shadow-card: 0 2px 12px rgba(0, 0, 0, 0.06);
+  --shadow-soft: 0 1px 4px rgba(0, 0, 0, 0.04);
+
+  --app-max-width: 430px;
+  --touch-min-size: 44px;
+  --header-height: 56px;
+  --bottom-nav-height: 64px;
+
+  --font-family:
+    'Pretendard', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo',
+    'Noto Sans KR', 'Malgun Gothic', sans-serif;
+}

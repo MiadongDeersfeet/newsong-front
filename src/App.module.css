@@ -1,0 +1,25 @@
+.shell {
+  width: 100%;
+  max-width: var(--app-max-width);
+  min-height: 100dvh;
+  margin: 0 auto;
+  background: var(--color-bg-app);
+  box-shadow: 0 0 40px rgba(0, 0, 0, 0.08);
+}
+
+.placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  min-height: calc(100dvh - var(--bottom-nav-height));
+  padding: 24px 24px calc(var(--bottom-nav-height) + 24px);
+  text-align: center;
+  gap: 8px;
+}
+
+.placeholderNote {
+  font-size: 14px;
+  color: var(--color-text-muted);
+}

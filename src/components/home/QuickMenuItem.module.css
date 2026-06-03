@@ -1,0 +1,56 @@
+.item {
+  flex: 1;
+  min-width: 0;
+}
+
+.link {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 2px;
+  min-height: var(--touch-min-size);
+}
+
+.iconBox {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  border-radius: var(--radius-md);
+}
+
+.green {
+  background: var(--color-icon-green-bg);
+  color: var(--color-primary-green-dark);
+}
+
+.blue {
+  background: var(--color-icon-blue-bg);
+  color: var(--color-primary-blue);
+}
+
+.yellow {
+  background: var(--color-icon-yellow-bg);
+  color: #c9a227;
+}
+
+.indigo {
+  background: var(--color-icon-indigo-bg);
+  color: #5c6bc0;
+}
+
+.icon {
+  width: 26px;
+  height: 26px;
+}
+
+.label {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--color-text-primary);
+  text-align: center;
+  line-height: 1.2;
+  word-break: keep-all;
+}

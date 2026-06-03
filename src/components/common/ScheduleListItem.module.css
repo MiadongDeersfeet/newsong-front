@@ -1,0 +1,47 @@
+.item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 0;
+}
+
+.iconBadge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.iconWorship {
+  background: var(--color-icon-blue-bg);
+  color: var(--color-primary-blue);
+}
+
+.iconPrayer {
+  background: var(--color-icon-green-bg);
+  color: var(--color-primary-green-dark);
+}
+
+.iconChurch {
+  background: var(--color-icon-purple-bg);
+  color: #7c4dbd;
+}
+
+.iconDefault {
+  background: var(--color-icon-blue-bg);
+  color: var(--color-primary-blue);
+}
+
+.icon {
+  width: 18px;
+  height: 18px;
+}
+
+.text {
+  font-size: 13px;
+  color: var(--color-text-secondary);
+  line-height: 1.4;
+}
