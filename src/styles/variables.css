@@ -3,6 +3,20 @@
   --color-primary-green-dark: #2e7d32;
   --color-primary-teal: #0f766e;
   --color-primary-soft: #e6f4f1;
+
+  --color-board-filter-bg: #e8f6f4;
+  --color-board-filter-text: #0d5c56;
+  --color-board-filter-active-bg: #6bb8ad;
+  --color-board-badge-notice-bg: #dff5f1;
+  --color-board-badge-notice-text: #0f5f58;
+  --color-board-badge-prayer-bg: #e3f0fa;
+  --color-board-badge-prayer-text: #2a5f8f;
+  --color-board-badge-cell-bg: #edf8ee;
+  --color-board-badge-cell-text: #2e7d32;
+  --color-board-badge-worship-bg: #faf4e8;
+  --color-board-badge-worship-text: #6b5a3e;
+  --color-board-badge-new-song-bg: #eef8f4;
+  --color-board-badge-new-song-text: #2f6f5f;
   --color-birthday-marker: #f59e0b;
   --color-primary-blue: #5c9ded;
   --color-primary-blue-dark: #3d7bd4;

@@ -25,9 +25,10 @@ export function CellReviewList() {
       <header className={styles.pageHeader} ref={listTopRef}>
         <h1 className={styles.title}>셀후기</h1>
         <p className={styles.subtitle}>
-          함께 나눈 말씀과 은혜를 돌아보세요
-          <br />
-          주일별 셀모임 후기를 확인할 수 있습니다.
+        서로 돌아보아 사랑과 선행을 격려하며<br />
+모이기를 폐하는 어떤 사람들의 습관과 같이 하지 말고<br />
+오직 권하여 그 날이 가까움을 볼수록 더욱 그리하자.<br />
+히브리서 10:24–25
         </p>
       </header>
 

@@ -2,6 +2,8 @@ import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import { MainLayout } from './components/layout/MainLayout';
 import { Home } from './pages/Home';
 import { Calendar } from './pages/Calendar';
+import { Board } from './pages/Board';
+import { WorshipSetlistDetail } from './pages/WorshipSetlistDetail';
 import { CellReviewList } from './pages/CellReviewList';
 import { CellReviewDetail } from './pages/CellReviewDetail';
 import styles from './App.module.css';
@@ -22,7 +24,11 @@ export default function App() {
         <Routes>
           <Route element={<MainLayout />}>
             <Route path="/" element={<Home />} />
-            <Route path="/board" element={<PlaceholderPage title="게시판" />} />
+            <Route path="/board" element={<Board />} />
+            <Route
+              path="/board/worship-setlists/:postId"
+              element={<WorshipSetlistDetail />}
+            />
             <Route path="/calendar" element={<Calendar />} />
             <Route
               path="/calendar/birthdays"

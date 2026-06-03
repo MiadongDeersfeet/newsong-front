@@ -1,5 +1,17 @@
 const PAGE_SIZE = 5;
 
+/** 셀 목록·게시판에서 표시할 셀 대표 이름 */
+const CELL_LEADER_BY_CELL_NAME = {
+  현숙셀: '김미진',
+  겸셀: '박은결',
+  영셀: '김윤기',
+  장로셀: '김성',
+};
+
+export function getCellLeaderName(cellName) {
+  return CELL_LEADER_BY_CELL_NAME[cellName] ?? cellName;
+}
+
 export function getCellReviewPageSize() {
   return PAGE_SIZE;
 }

@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import { IconChevronRight } from '../common/icons/Icons';
-import { formatSundayLabel } from '../../utils/cellReviewUtils';
+import { formatSundayLabel, getCellLeaderName } from '../../utils/cellReviewUtils';
 import styles from './CellMeetingListItem.module.css';
 
 export function CellMeetingListItem({ meeting }) {
@@ -9,7 +9,7 @@ export function CellMeetingListItem({ meeting }) {
       <Link to={`/cell-reviews/${meeting.meetingId}`} className={styles.card}>
         <div className={styles.meta}>
           <span className={styles.dateChip}>{formatSundayLabel(meeting.sundayDate)}</span>
-          <span className={styles.cellChip}>{meeting.cellName}</span>
+          <span className={styles.cellChip}>{getCellLeaderName(meeting.cellName)}</span>
         </div>
         <h2 className={styles.title}>{meeting.title}</h2>
         <p className={styles.scripture}>{meeting.scripture}</p>

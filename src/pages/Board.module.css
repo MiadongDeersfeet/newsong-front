@@ -1,0 +1,41 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+  background: var(--color-bg-app);
+}
+
+.pageHeader {
+  padding: 16px 16px 4px;
+  padding-top: calc(16px + env(safe-area-inset-top, 0px));
+}
+
+.title {
+  margin: 0 0 8px;
+  font-size: 22px;
+  font-weight: 800;
+  color: var(--color-text-primary);
+  letter-spacing: -0.02em;
+}
+
+.subtitle {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--color-text-muted);
+}
+
+.stickyBar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  padding: 8px 16px 10px;
+  background: var(--color-bg-app);
+  box-shadow: 0 1px 0 rgba(15, 118, 110, 0.06);
+}
+
+.main {
+  flex: 1;
+  padding: 0 16px
+    calc(var(--bottom-nav-height) + 28px + env(safe-area-inset-bottom, 0px));
+}
