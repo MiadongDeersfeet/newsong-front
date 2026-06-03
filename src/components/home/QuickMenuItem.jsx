@@ -11,7 +11,7 @@ import styles from './QuickMenuItem.module.css';
 const MENU_ICONS = {
   notice: IconNotice,
   'prayer-letter': IconEnvelopeHeart,
-  'cell-reflections': IconDocument,
+  'cell-reviews': IconDocument,
   calendar: IconCalendar,
   'declaration-room': IconChat,
 };

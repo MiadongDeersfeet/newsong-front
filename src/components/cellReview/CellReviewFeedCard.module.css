@@ -1,0 +1,55 @@
+.card {
+  padding: 16px;
+  border-radius: var(--radius-lg);
+  background: var(--color-bg-card);
+  box-shadow: var(--shadow-card);
+  border: 1px solid rgba(0, 0, 0, 0.04);
+}
+
+.authorRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.authorInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.authorName {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--color-text-primary);
+}
+
+.createdAt {
+  font-size: 12px;
+  color: var(--color-text-muted);
+}
+
+.content {
+  margin: 0 0 12px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--color-text-primary);
+  word-break: keep-all;
+}
+
+.image {
+  width: 100%;
+  border-radius: var(--radius-md);
+  margin-bottom: 12px;
+  object-fit: cover;
+}
+
+.encouragement {
+  margin: 0;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--color-accent-orange);
+}

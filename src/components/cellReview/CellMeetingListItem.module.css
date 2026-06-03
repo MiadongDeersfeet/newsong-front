@@ -1,0 +1,73 @@
+.card {
+  position: relative;
+  display: block;
+  padding: 16px 40px 16px 16px;
+  border-radius: var(--radius-lg);
+  background: var(--color-bg-card);
+  box-shadow: var(--shadow-card);
+  border: 1px solid rgba(0, 0, 0, 0.04);
+  text-decoration: none;
+  color: inherit;
+}
+
+.card:active {
+  opacity: 0.92;
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.dateChip,
+.cellChip {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.dateChip {
+  background: var(--color-icon-green-bg);
+  color: var(--color-primary-green-dark);
+}
+
+.cellChip {
+  background: var(--color-icon-blue-bg);
+  color: var(--color-primary-blue-dark);
+}
+
+.title {
+  margin: 0 0 6px;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--color-text-primary);
+  line-height: 1.35;
+  word-break: keep-all;
+}
+
+.scripture {
+  margin: 0 0 8px;
+  font-size: 13px;
+  color: var(--color-text-secondary);
+}
+
+.stats {
+  margin: 0;
+  font-size: 12px;
+  color: var(--color-text-muted);
+}
+
+.chevron {
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 18px;
+  height: 18px;
+  color: var(--color-text-muted);
+}

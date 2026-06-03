@@ -8,7 +8,7 @@ export const churchMotto = {
 export const quickMenus = [
   { id: 'notice', label: '공지사항', path: '/notice', color: 'green' },
   { id: 'prayer-letter', label: '기도편지', path: '/prayer-letters', color: 'blue' },
-  { id: 'cell-reflections', label: '셀후기', path: '/cell-reflections', color: 'yellow' },
+  { id: 'cell-reviews', label: '셀후기', path: '/cell-reviews', color: 'yellow' },
   { id: 'calendar', label: '캘린더', path: '/calendar', color: 'teal' },
   { id: 'declaration-room', label: '선포방', path: '/rooms', color: 'indigo' },
 ];

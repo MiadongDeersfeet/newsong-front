@@ -1,0 +1,64 @@
+.header {
+  padding: 16px;
+  border-radius: var(--radius-lg);
+  background: var(--color-bg-card-mint);
+  border: 1px solid rgba(46, 125, 50, 0.08);
+  box-shadow: var(--shadow-soft);
+}
+
+.backLink {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--touch-min-size);
+  margin-bottom: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-primary-green-dark);
+  text-decoration: none;
+}
+
+.cellName {
+  display: inline-flex;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--color-icon-blue-bg);
+  color: var(--color-primary-blue-dark);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.date {
+  margin: 10px 0 6px;
+  font-size: 13px;
+  color: var(--color-text-secondary);
+}
+
+.title {
+  margin: 0 0 8px;
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--color-text-primary);
+  line-height: 1.35;
+  word-break: keep-all;
+}
+
+.scripture {
+  margin: 0 0 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-primary-green-dark);
+}
+
+.summary {
+  margin: 0 0 12px;
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--color-text-secondary);
+}
+
+.reviewCount {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--color-primary-green-dark);
+}

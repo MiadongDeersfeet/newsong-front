@@ -2,6 +2,8 @@ import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import { MainLayout } from './components/layout/MainLayout';
 import { Home } from './pages/Home';
 import { Calendar } from './pages/Calendar';
+import { CellReviewList } from './pages/CellReviewList';
+import { CellReviewDetail } from './pages/CellReviewDetail';
 import styles from './App.module.css';
 
 function PlaceholderPage({ title }) {
@@ -30,7 +32,8 @@ export default function App() {
             <Route path="/profile" element={<PlaceholderPage title="내정보" />} />
             <Route path="/notice" element={<PlaceholderPage title="공지사항" />} />
             <Route path="/prayer-letters" element={<PlaceholderPage title="기도편지" />} />
-            <Route path="/cell-reflections" element={<PlaceholderPage title="셀후기" />} />
+            <Route path="/cell-reviews" element={<CellReviewList />} />
+            <Route path="/cell-reviews/:meetingId" element={<CellReviewDetail />} />
           </Route>
         </Routes>
       </div>
