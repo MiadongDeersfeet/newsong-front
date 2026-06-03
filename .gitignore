@@ -51,6 +51,6 @@ Thumbs.db
 *.key
 credentials.json
 
-# Optional deploy platform local config (계정·토큰 포함 가능)
+# Optional deploy platform local config (계정·큰 포함 가능)
 .vercel/
 .netlify/

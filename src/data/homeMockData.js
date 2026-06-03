@@ -6,11 +6,11 @@ export const churchMotto = {
 };
 
 export const quickMenus = [
-  { id: 'meditation', label: '매일묵상', path: '/meditations', color: 'green' },
+  { id: 'notice', label: '공지사항', path: '/notice', color: 'green' },
   { id: 'prayer-letter', label: '기도편지', path: '/prayer-letters', color: 'blue' },
-  { id: 'sermon-summary', label: '말씀요약', path: '/sermons', color: 'yellow' },
-  { id: 'calendar', label: '교회캘린더', path: '/calendar', color: 'green' },
-  { id: 'declaration-room', label: '말씀선포방', path: '/rooms', color: 'indigo' },
+  { id: 'cell-reflections', label: '셀후기', path: '/cell-reflections', color: 'yellow' },
+  { id: 'calendar', label: '캘린더', path: '/calendar', color: 'teal' },
+  { id: 'declaration-room', label: '선포방', path: '/rooms', color: 'indigo' },
 ];
 
 export const weeklySchedules = [
@@ -37,24 +37,27 @@ export const weeklySchedules = [
   },
 ];
 
-export const sermonSummary = {
-  title: '금주 목사님 말씀 요약',
-  preview:
-    '믿음은 보이지 않는 것을 믿는 것입니다. 하나님의 약속은 반드시 이루어지며, 그분의 때는 가장 완전합니다.',
-};
-
 export const latestPrayerLetter = {
+  id: 1,
   date: '2026년 6월 1일',
-  writer: '이지혜 집사',
+  writer: '박금미 선교사',
   preview:
     '지난 한 주도 하나님이 함께하심을 경험했습니다. 기도해 주셔서 감사합니다.',
+  detailPath: '/prayer-letters',
+  isNew: true,
 };
 
 export const monthlyBirthdays = [
-  { id: 1, name: '김민수', birthday: '6.05' },
-  { id: 2, name: '이하은', birthday: '6.18' },
-  { id: 3, name: '박지훈', birthday: '6.29' },
+  { id: 1, name: '김철기', birthday: '6.05', dayOfWeek: '목' },
+  { id: 2, name: '박총신', birthday: '6.18', dayOfWeek: '수' },
+  { id: 3, name: '김대숙', birthday: '6.29', dayOfWeek: '일' },
 ];
+
+export const homeCardLinks = {
+  weeklySchedule: '/calendar',
+  prayerLetter: '/prayer-letters',
+  birthdays: '/calendar/birthdays',
+};
 
 export const bottomNavItems = [
   { id: 'home', label: '홈', path: '/', icon: 'home' },

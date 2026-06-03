@@ -10,8 +10,11 @@
   min-height: var(--touch-min-size);
 }
 
+a.header,
 button.header {
   cursor: pointer;
+  color: inherit;
+  text-decoration: none;
 }
 
 .iconWrap {

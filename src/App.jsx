@@ -1,6 +1,7 @@
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import { MainLayout } from './components/layout/MainLayout';
 import { Home } from './pages/Home';
+import { Calendar } from './pages/Calendar';
 import styles from './App.module.css';
 
 function PlaceholderPage({ title }) {
@@ -20,12 +21,16 @@ export default function App() {
           <Route element={<MainLayout />}>
             <Route path="/" element={<Home />} />
             <Route path="/board" element={<PlaceholderPage title="게시판" />} />
-            <Route path="/calendar" element={<PlaceholderPage title="캘린더" />} />
+            <Route path="/calendar" element={<Calendar />} />
+            <Route
+              path="/calendar/birthdays"
+              element={<PlaceholderPage title="이번 달 생일자" />}
+            />
             <Route path="/rooms" element={<PlaceholderPage title="모임방" />} />
             <Route path="/profile" element={<PlaceholderPage title="내정보" />} />
-            <Route path="/meditations" element={<PlaceholderPage title="매일묵상" />} />
+            <Route path="/notice" element={<PlaceholderPage title="공지사항" />} />
             <Route path="/prayer-letters" element={<PlaceholderPage title="기도편지" />} />
-            <Route path="/sermons" element={<PlaceholderPage title="말씀요약" />} />
+            <Route path="/cell-reflections" element={<PlaceholderPage title="셀후기" />} />
           </Route>
         </Routes>
       </div>

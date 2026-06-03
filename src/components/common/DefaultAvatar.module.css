@@ -1,0 +1,49 @@
+.avatar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+.sm {
+  width: 32px;
+  height: 32px;
+}
+
+.md {
+  width: 40px;
+  height: 40px;
+}
+
+.lg {
+  width: 56px;
+  height: 56px;
+}
+
+.placeholder {
+  background: var(--avatar-bg-default);
+  color: var(--avatar-icon-default);
+}
+
+.photo {
+  display: block;
+  object-fit: cover;
+  background: var(--avatar-bg-default);
+}
+
+.silhouette {
+  width: 62%;
+  height: 62%;
+}
+
+.sm .silhouette {
+  width: 58%;
+  height: 58%;
+}
+
+.lg .silhouette {
+  width: 55%;
+  height: 55%;
+}

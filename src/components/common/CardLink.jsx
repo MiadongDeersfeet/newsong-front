@@ -1,11 +1,12 @@
+import { Link } from 'react-router-dom';
 import { IconChevronRight } from './icons/Icons';
 import styles from './CardLink.module.css';
 
-export function CardLink({ href, children, variant = 'blue' }) {
+export function CardLink({ to, children, variant = 'blue' }) {
   return (
-    <a href={href} className={`${styles.link} ${styles[variant]}`}>
+    <Link to={to} className={`${styles.link} ${styles[variant]}`}>
       <span>{children}</span>
       <IconChevronRight className={styles.chevron} aria-hidden="true" />
-    </a>
+    </Link>
   );
 }

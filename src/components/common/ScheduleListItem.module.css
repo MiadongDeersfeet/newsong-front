@@ -1,8 +1,20 @@
 .item {
+  list-style: none;
+}
+
+.link,
+.row {
   display: flex;
   align-items: center;
   gap: 10px;
-  padding: 6px 0;
+  padding: 8px 0;
+  min-height: var(--touch-min-size);
+  text-decoration: none;
+  color: inherit;
+}
+
+.link:active {
+  opacity: 0.7;
 }
 
 .iconBadge {

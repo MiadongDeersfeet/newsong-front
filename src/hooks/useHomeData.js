@@ -2,7 +2,6 @@ import {
   churchMotto,
   quickMenus,
   weeklySchedules,
-  sermonSummary,
   latestPrayerLetter,
   monthlyBirthdays,
 } from '../data/homeMockData';
@@ -16,7 +15,6 @@ export function useHomeData() {
     churchMotto,
     quickMenus,
     weeklySchedules,
-    sermonSummary,
     latestPrayerLetter,
     monthlyBirthdays,
     isLoading: false,

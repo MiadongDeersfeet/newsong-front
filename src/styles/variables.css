@@ -1,6 +1,9 @@
 :root {
   --color-primary-green: #4caf50;
   --color-primary-green-dark: #2e7d32;
+  --color-primary-teal: #0f766e;
+  --color-primary-soft: #e6f4f1;
+  --color-birthday-marker: #f59e0b;
   --color-primary-blue: #5c9ded;
   --color-primary-blue-dark: #3d7bd4;
   --color-accent-yellow: #f5a623;
@@ -35,6 +38,9 @@
   --touch-min-size: 44px;
   --header-height: 56px;
   --bottom-nav-height: 64px;
+
+  --avatar-bg-default: #e8e8e8;
+  --avatar-icon-default: #b2b2b2;
 
   --font-family:
     'Pretendard', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo',

@@ -1,23 +1,23 @@
 import { Link } from 'react-router-dom';
 import {
-  IconBook,
   IconCalendar,
   IconChat,
   IconDocument,
   IconEnvelopeHeart,
+  IconNotice,
 } from '../common/icons/Icons';
 import styles from './QuickMenuItem.module.css';
 
 const MENU_ICONS = {
-  meditation: IconBook,
+  notice: IconNotice,
   'prayer-letter': IconEnvelopeHeart,
-  'sermon-summary': IconDocument,
+  'cell-reflections': IconDocument,
   calendar: IconCalendar,
   'declaration-room': IconChat,
 };
 
 export function QuickMenuItem({ menu }) {
-  const Icon = MENU_ICONS[menu.id] || IconBook;
+  const Icon = MENU_ICONS[menu.id] || IconNotice;
 
   return (
     <li className={styles.item}>

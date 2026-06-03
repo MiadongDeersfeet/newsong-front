@@ -1,0 +1,91 @@
+/* DayPicker 기본 스타일 위에 새노래교회 캘린더 테마 적용 */
+.church-calendar .rdp-root {
+  --rdp-accent-color: var(--color-primary-green-dark);
+  --rdp-accent-background-color: #e6f4f1;
+  --rdp-day-height: 44px;
+  --rdp-day-width: 44px;
+  --rdp-day_button-height: 42px;
+  --rdp-day_button-width: 42px;
+  --rdp-day_button-border-radius: 50%;
+  --rdp-outside-opacity: 0.35;
+  width: 100%;
+  margin: 0;
+}
+
+.church-calendar .rdp-month {
+  width: 100%;
+}
+
+.church-calendar .rdp-month_grid {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0 4px;
+}
+
+.church-calendar .rdp-weekday {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--color-text-muted);
+  padding-bottom: 4px;
+}
+
+.church-calendar .rdp-weekday:nth-child(1) {
+  color: #c45c5c;
+}
+
+.church-calendar .rdp-weekday:nth-child(7) {
+  color: var(--color-primary-blue-dark);
+}
+
+.church-calendar .rdp-day {
+  padding: 2px;
+}
+
+.church-calendar .rdp-day_button {
+  position: relative;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-text-primary);
+  border: 2px solid transparent;
+}
+
+.church-calendar .rdp-day_button:hover:not(:disabled) {
+  background: var(--color-icon-green-bg);
+}
+
+.church-calendar .rdp-today:not(.rdp-selected) .rdp-day_button {
+  background: #e6f4f1;
+  border-color: #b8e0d8;
+  color: var(--color-primary-green-dark);
+}
+
+.church-calendar .rdp-selected .rdp-day_button {
+  background: var(--color-primary-green-dark);
+  color: #fff;
+  border-color: var(--color-primary-green-dark);
+}
+
+.church-calendar .rdp-selected .rdp-day_button:hover {
+  background: #256628;
+}
+
+.church-calendar .rdp-outside .rdp-day_button {
+  color: var(--color-text-muted);
+}
+
+.church-calendar .rdp-disabled .rdp-day_button {
+  opacity: 0.35;
+}
+
+.church-calendar .rdp-month_caption {
+  display: none;
+}
+
+.church-calendar .rdp-nav {
+  display: none;
+}

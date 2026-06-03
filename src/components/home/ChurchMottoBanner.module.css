@@ -1,12 +1,16 @@
 .banner {
+  position: relative;
   overflow: hidden;
   border-radius: var(--radius-xl);
   box-shadow: var(--shadow-card);
+  aspect-ratio: 2 / 1;
+  max-height: 200px;
 }
 
 .bannerImage {
   display: block;
   width: 100%;
-  height: auto;
-  vertical-align: middle;
+  height: 100%;
+  object-fit: cover;
+  object-position: center right;
 }
